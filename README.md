@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global cloud data archival, snapshot management, and observability data lake market is estimated at **$18B–$25B+**, driven by explosive telemetry growth and compliance retention mandates. The sector is **moderately fragmented**, split between hyperscale cloud data platforms (Snowflake), enterprise backup/security incumbents (Veeam, Rubrik, Cohesity), and specialized object-storage search innovators (Cribl, Hydrolix, ChaosSearch).
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Starting Pricing | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
