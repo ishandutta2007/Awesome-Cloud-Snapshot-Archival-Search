@@ -63,129 +63,77 @@ The global cloud data archival, snapshot management, and observability data lake
 
 ## Open-Source GitHub Projects
 
-
-
-- **[OpenSearch Searchable Snapshots](https://github.com)**  
-
-  Open-source distributed search engine supporting remote-backed storage and searchable snapshots to query archived indices directly from S3-compatible object stores.
-
-
-
-- **[Quickwit](https://github.com)**  
-
-  Cloud-native, stateless open-source search engine built in Rust designed to execute sub-second full-text and analytical queries directly on Amazon S3 and object storage.
-
-
-
-- **[ZincObserve / OpenObserve](https://github.com)**  
-
-  High-performance open-source observability and log search platform storing compressed Parquet files directly in S3/MinIO with significantly lower storage costs.
-
-
-
-- **[Grafana Loki](https://github.com)**  
-
-  Horizontally scalable, cloud-native open-source log aggregation system engineered to store compressed log chunks and indexes directly in S3, GCS, or MinIO.
-
-
-
-- **[VictoriaLogs](https://github.com)**  
-
-  Fast, resource-efficient open-source log database capable of high-ratio compression and rapid full-text search across terabytes of archived telemetry data.
-
-
-
-- **[ClickHouse](https://github.com)**  
-
-  Blazing-fast open-source columnar OLAP database supporting tiered object storage (S3/GCS), zero-copy replication, and compressed historical log analytics.
-
-
-
-- **[Apache Doris](https://github.com)**  
-
-  High-performance open-source real-time analytical database featuring compute-storage separation and direct querying over S3, HDFS, Iceberg, and Parquet archives.
-
-
-
-- **[StarRocks](https://github.com)**  
-
-  Next-generation open-source MPP analytical database enabling sub-second queries directly on cold object storage data lakes without data migration.
-
-
-
-- **[DuckDB](https://github.com)**  
-
-  In-process open-source analytical SQL engine capable of querying partitioned Parquet, JSON, and Iceberg snapshots directly over HTTP/S3 with predicate pushdown.
-
-
-
-- **[Trino](https://github.com)**  
-
-  Distributed open-source SQL query engine engineered to federate and search massive historical datasets archived across S3, Iceberg, Delta Lake, and Hive.
-
-
-
-- **[Apache Iceberg](https://github.com)**  
-
-  Open-source table format for huge analytic datasets providing snapshot isolation, time-travel queries, and partition evolution on cloud object storage.
-
-
-
-- **[Delta Lake](https://github.com)**  
-
-  Open-source storage framework bringing ACID transactions, scalable metadata indexing, and snapshot time-travel queries to cloud data lakes.
-
-
-
-- **[Apache Hudi](https://github.com)**  
-
-  Open-source data lakehouse platform enabling incremental snapshot queries, record-level indexing, and time-travel over cloud object storage.
-
-
-
-- **[Meilisearch](https://github.com)**  
-
-  Fast, developer-friendly open-source search engine supporting automated snapshot creation, S3 backups, and instant full-text search restoration.
-
-
-
-- **[Typesense](https://github.com)**  
-
-  Open-source typo-tolerant search engine built in C++ featuring automated snapshot backups for portable archival and rapid disaster recovery.
-
-
-
-- **[Tantivy](https://github.com)**  
-
-  High-speed open-source full-text search engine library in Rust powering modern cloud-native object-storage search engines like Quickwit.
-
-
-
-- **[MinIO](https://github.com)**  
-
+- **[MinIO](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance, S3-compatible open-source object storage server with bucket versioning, object locking, and bucket notifications for self-hosted archival tiers.
 
+- **[Meilisearch](https://github.com/meilisearch/meilisearch)** [![GitHub stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
+  Fast, developer-friendly open-source search engine supporting automated snapshot creation, S3 backups, and instant full-text search restoration.
 
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+  Blazing-fast open-source columnar OLAP database supporting tiered object storage (S3/GCS), zero-copy replication, and compressed historical log analytics.
 
-- **[Kopia](https://github.com)**  
+- **[Restic](https://github.com/restic/restic)** [![GitHub stars](https://img.shields.io/github/stars/restic/restic?style=social&color=white)](https://github.com/restic/restic/stargazers)  
+  Fast, deduplicated, encrypted backup and snapshot tool supporting S3/B2/Azure with FUSE-based snapshot file browsing.
 
+- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+  In-process open-source analytical SQL engine capable of querying partitioned Parquet, JSON, and Iceberg snapshots directly over HTTP/S3 with predicate pushdown.
+
+- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+  Horizontally scalable, cloud-native open-source log aggregation system engineered to store compressed log chunks and indexes directly in S3, GCS, or MinIO.
+
+- **[Typesense](https://github.com/typesense/typesense)** [![GitHub stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
+  Open-source typo-tolerant search engine built in C++ featuring automated snapshot backups for portable archival and rapid disaster recovery.
+
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+  High-performance observability data pipeline for routing, transforming, and archiving high-volume logs into S3 Parquet buckets for downstream search.
+
+- **[OpenObserve (ZincObserve)](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+  High-performance open-source observability and log search platform storing compressed Parquet files directly in S3/MinIO with significantly lower storage costs.
+
+- **[Apache Doris](https://github.com/apache/doris)** [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
+  High-performance open-source real-time analytical database featuring compute-storage separation and direct querying over S3, HDFS, Iceberg, and Parquet archives.
+
+- **[Thanos](https://github.com/thanos-io/thanos)** [![GitHub stars](https://img.shields.io/github/stars/thanos-io/thanos?style=social&color=white)](https://github.com/thanos-io/thanos/stargazers)  
+  Highly available Prometheus setup with long-term object storage (S3/GCS/Azure) archival and global querying capabilities.
+
+- **[VictoriaLogs (VictoriaMetrics)](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+  Fast, resource-efficient open-source log database capable of high-ratio compression and rapid full-text search across terabytes of archived telemetry data.
+
+- **[Tantivy](https://github.com/quickwit-oss/tantivy)** [![GitHub stars](https://img.shields.io/github/stars/quickwit-oss/tantivy?style=social&color=white)](https://github.com/quickwit-oss/tantivy/stargazers)  
+  High-speed open-source full-text search engine library in Rust powering modern cloud-native object-storage search engines like Quickwit.
+
+- **[Trino](https://github.com/trinodb/trino)** [![GitHub stars](https://img.shields.io/github/stars/trinodb/trino?style=social&color=white)](https://github.com/trinodb/trino/stargazers)  
+  Distributed open-source SQL query engine engineered to federate and search massive historical datasets archived across S3, Iceberg, Delta Lake, and Hive.
+
+- **[OpenSearch Searchable Snapshots](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+  Open-source distributed search engine supporting remote-backed storage and searchable snapshots to query archived indices directly from S3-compatible object stores.
+
+- **[StarRocks](https://github.com/StarRocks/starrocks)** [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
+  Next-generation open-source MPP analytical database enabling sub-second queries directly on cold object storage data lakes without data migration.
+
+- **[Kopia](https://github.com/kopia/kopia)** [![GitHub stars](https://img.shields.io/github/stars/kopia/kopia?style=social&color=white)](https://github.com/kopia/kopia/stargazers)  
   Fast, encrypted open-source backup and snapshot tool supporting content-addressable deduplication and instant snapshot browsing/mounting across cloud object stores.
 
+- **[Velero](https://github.com/vmware-tanzu/velero)** [![GitHub stars](https://img.shields.io/github/stars/vmware-tanzu/velero?style=social&color=white)](https://github.com/vmware-tanzu/velero/stargazers)  
+  Kubernetes cluster resource and persistent volume snapshot archival tool for backing up and migrating workloads to cloud object storage.
 
+- **[Quickwit](https://github.com/quickwit-oss/quickwit)** [![GitHub stars](https://img.shields.io/github/stars/quickwit-oss/quickwit?style=social&color=white)](https://github.com/quickwit-oss/quickwit/stargazers)  
+  Cloud-native, stateless open-source search engine built in Rust designed to execute sub-second full-text and analytical queries directly on Amazon S3 and object storage.
 
-### Additional Strong Open-Source Options
+- **[Delta Lake](https://github.com/delta-io/delta)** [![GitHub stars](https://img.shields.io/github/stars/delta-io/delta?style=social&color=white)](https://github.com/delta-io/delta/stargazers)  
+  Open-source storage framework bringing ACID transactions, scalable metadata indexing, and snapshot time-travel queries to cloud data lakes.
 
+- **[Apache Iceberg](https://github.com/apache/iceberg)** [![GitHub stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
+  Open-source table format for huge analytic datasets providing snapshot isolation, time-travel queries, and partition evolution on cloud object storage.
 
+- **[Apache Hudi](https://github.com/apache/hudi)** [![GitHub stars](https://img.shields.io/github/stars/apache/hudi?style=social&color=white)](https://github.com/apache/hudi/stargazers)  
+  Open-source data lakehouse platform enabling incremental snapshot queries, record-level indexing, and time-travel over cloud object storage.
 
-- **[Restic](https://github.com)** for fast, deduplicated, encrypted snapshots to S3/B2/Azure with FUSE-based snapshot file browsing.
+- **[Apache Pinot](https://github.com/apache/pinot)** [![GitHub stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
+  Real-time distributed OLAP datastore supporting tiered storage with deep-store archival in S3/GCS for low-latency analytical queries.
 
-- **[Velero](https://github.com)** for Kubernetes cluster resource and persistent volume snapshot archival to object storage.
-
-- **[Apache Parquet](https://github.com)** for columnar archival storage enabling fast column pruning and predicate pushdown during cold searches.
-
-- **[Vector](https://github.com)** for routing, transforming, and archiving high-volume logs into S3 Parquet buckets for downstream search.
-
-- Many community **S3-to-Parquet archival pipelines** and **serverless Athena/DuckDB log query scripts** for low-cost compliance retention.
+- **[Apache Parquet](https://github.com/apache/parquet-java)** [![GitHub stars](https://img.shields.io/github/stars/apache/parquet-java?style=social&color=white)](https://github.com/apache/parquet-java/stargazers)  
+  Columnar archival storage format enabling fast column pruning and predicate pushdown during cold object-storage searches.
 
 
 
