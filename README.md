@@ -1,18 +1,12 @@
-# Awesome-Cloud-Snapshot-Archival-Search
+# Awesome Cloud Snapshot & Archival Search
 
-## Top Cloud Snapshot & Archival Search Ecosystem
+## Top Cloud Snapshot, Cold-Tier Indexing & Object-Storage Archival Search Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Object-Storage Search, Cold Tier Indexing, Historical Log Replay & Cost-Effective Data Archival*  
-
+**Curated List of SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on Amazon S3 / GCS / Azure Blob Search, Cold-Tier Indexing, Historical Log Replay, Immutable Snapshot Recovery & Cost-Effective Data Archival*  
 **Last updated: December 2026**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Cloud Snapshot & Archival Search**. These tools decouple compute from storage to query, index, hydrate, and analyze historical logs, snapshots, backups, and cold datasets stored directly in low-cost cloud object storage (such as Amazon S3, Google Cloud Storage, and Azure Blob Storage) without maintaining expensive hot-tier clusters.
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Cloud Snapshot & Archival Search**. These tools decouple compute from storage to query, index, hydrate, and analyze historical logs, VM/Kubernetes snapshots, backups, and cold datasets stored directly in low-cost cloud object storage (such as Amazon S3, Google Cloud Storage, and Azure Blob Storage) without maintaining expensive hot-tier clusters.
 
 
 
