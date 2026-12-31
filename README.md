@@ -1,3 +1,5 @@
+![Awesome Cloud Snapshot & Archival Search Banner](assets/banner.svg)
+
 # Awesome Cloud Snapshot & Archival Search
 
 ## Top Cloud Snapshot, Cold-Tier Indexing & Object-Storage Archival Search Ecosystem
