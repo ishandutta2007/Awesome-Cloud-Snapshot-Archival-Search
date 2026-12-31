@@ -24,7 +24,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📚 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -36,11 +36,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 🌐 Sector Overview & Market Dynamics
 
 The global cloud data archival, snapshot management, and observability data lake market is estimated at **$18B–$25B+**, driven by explosive telemetry growth and compliance retention mandates. The sector is **moderately fragmented**, split between hyperscale cloud data platforms (Snowflake), enterprise backup/security incumbents (Veeam, Rubrik, Cohesity), and specialized object-storage search innovators (Cribl, Hydrolix, ChaosSearch).
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Starting Pricing | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ The global cloud data archival, snapshot management, and observability data lake
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[MinIO](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance, S3-compatible open-source object storage server with bucket versioning, object locking, and bucket notifications for self-hosted archival tiers.
@@ -137,7 +137,7 @@ The global cloud data archival, snapshot management, and observability data lake
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -155,7 +155,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
