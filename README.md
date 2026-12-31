@@ -180,3 +180,13 @@ Star the repo if you find it useful!
 **Made for data engineers, SREs, security analysts, and open-source developers.**  
 
 Let's make cloud snapshot and archival search more open, fast, and cost-effective.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Snapshot-Archival-Search&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Snapshot-Archival-Search&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cloud Snapshot & Archival Search**! If you find this curated list helpful, please **star**, **fork**, and **share** the repository with your team and community.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ishandutta2007) — [Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
